@@ -1,0 +1,1 @@
+Estamos enfocados en la creación de un sistema embebido que pueda darnos el uso de un cruce de semáforos tanto como para vehículos como para peatones, pero con la prioridad de un pulsador para el peatón que manifiesta la reducción de su tiempo en el tablero.
